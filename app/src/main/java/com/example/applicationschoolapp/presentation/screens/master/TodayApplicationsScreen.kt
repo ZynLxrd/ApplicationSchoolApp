@@ -1,0 +1,10 @@
+package com.example.applicationschoolapp.presentation.screens.master
+
+import androidx.compose.runtime.Composable
+import androidx.navigation.NavHostController
+import com.example.applicationschoolapp.presentation.viewmodel.MainViewModel
+
+@Composable
+fun TodayApplicationsScreen(viewModel: MainViewModel, navController: NavHostController) {
+
+}
